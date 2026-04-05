@@ -6,7 +6,7 @@
 
 ```bash id="9n2z3k"
 git clone <repo_url>
-cd <repo_name>
+cd avito
 ```
 
 2. Создать виртуальное окружение:
@@ -46,3 +46,9 @@ pytest --alluredir=allure-results
 * `api_client.py` — работа с API
 * `conftest.py` — фикстуры
 * `data_generator.py` — генерация тестовых данных
+
+
+---
+
+## Allure отчёт
+![Allure Report](images/allure.png)
